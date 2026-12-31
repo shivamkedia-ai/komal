@@ -5,26 +5,27 @@ import { AnimatePresence, motion } from "framer-motion";
 import "./style.css";
 
 const reasons = [
-  ["Your kindness", "You have a way of making people feel seen, valued and cared for."],
-  ["Your smile", "Your smile can make an ordinary moment feel a little brighter."],
-  ["Your laughter", "Your laughter is the kind of sound that makes happy memories."],
-  ["Your honesty", "You bring sincerity into the little things, and that matters."],
-  ["Your big heart", "The care you show others says so much about the person you are."],
-  ["Your energy", "You bring your own special spark wherever you go."],
-  ["The little things", "Even the smallest things about you can make someone's day."],
-  ["Your strength", "You keep going, even when things aren't always easy."],
-  ["Being yourself", "You don't need to be anyone else to be wonderful."],
-  ["Your sense of humour", "You know how to make a moment lighter and more fun."],
-  ["Your thoughtfulness", "You remember that small gestures can mean a lot."],
-  ["Your courage", "There is something admirable about the way you face new things."],
-  ["Your friendship", "Having you around makes life feel a little less ordinary."],
-  ["Your dreams", "The things you hope for and work towards are worth celebrating."],
-  ["Your uniqueness", "There is nobody else quite like you, and that's a lovely thing."],
-  ["Your positive side", "You remind people that there is still good to find in a day."],
-  ["The memories", "The moments shared with you deserve a special place in the scrapbook."],
-  ["Unmatched", "The best thing about today is celebrating the one person who gets me without me even having to say a word."],
-  ["Simply you ", "The biggest reason is the simplest: you re you, and that s special." ]
+  ["Your kindness", "You have a gentle way of making everyone around you feel truly cared for and safe."],
+  ["Your smile", "Just seeing you smile brings a quiet warmth that makes everything feel a little softer."],
+  ["Your laughter", "Your laugh is my favorite sound—it effortlessly turns simple moments into the best memories."],
+  ["Your honesty", "I deeply appreciate how genuine and real you are in everything you say and do."],
+  ["Your big heart", "The endless warmth and care you give so freely says everything about how wonderful you are."],
+  ["Your energy", "You bring a comforting, uplifting light into every room you walk into."],
+  ["The little things", "It's the quiet, subtle things you do without even realizing it that mean the most."],
+  ["Your strength", "I admire how gracefully you carry yourself and keep going, even through tough days."],
+  ["Being yourself", "You never try to be anyone else, and that effortless authenticity is so rare and beautiful."],
+  ["Your sense of humour", "Thank you for always knowing how to bring a gentle laugh when it's needed most."],
+  ["Your thoughtfulness", "The way you remember the smallest details shows just how deeply you care."],
+  ["Your courage", "Watching you step forward into new things with such quiet bravery is truly inspiring."],
+  ["Your friendship", "Having you in my life makes every ordinary day feel warmer, lighter, and so much better."],
+  ["Your dreams", "Seeing the passion and heart you put into the things you hope for is a joy to witness."],
+  ["Your uniqueness", "There is truly no one else like you, and I'm so grateful for everything that makes you, you."],
+  ["Your positive side", "Even on cloudy days, you have a gentle way of reminding people that there is still good to hold onto."],
+  ["The memories", "Every moment spent with you is something I hold onto closely and appreciate more than you know."],
+  ["Unmatched", "Nothing compares to the comfort of having someone who understands you without needing a single word."],
+  ["Simply you", "Above everything else, I'm just endlessly grateful that you exist exactly as you are."]
 ];
+
 
 function App() {
   const [selected, setSelected] = useState(null);
