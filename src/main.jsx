@@ -3,7 +3,17 @@ import React, { useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { AnimatePresence, motion } from "framer-motion";
 import "./style.css";
+// Preload scrapbook photos in the background
+const preloadPhotos = () => {
+  for (let i = 1; i <= 19; i++) {
+    const img = new Image();
+    img.src = `/photos/${i}.jpeg`;
+  }
+};
 
+if (typeof window !== "undefined") {
+  window.addEventListener("load", preloadPhotos);
+}
 const reasons = [
   ["Your kindness", "You have a gentle way of making everyone around you feel truly cared for and safe."],
   ["Your smile", "Just seeing you smile brings a quiet warmth that makes everything feel a little softer."],
