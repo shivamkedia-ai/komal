@@ -100,9 +100,9 @@ function App() {
       <header className="hero">
         <div className="heart">💗</div>
         <p className="eyebrow">A LITTLE SOMETHING FOR YOU</p>
-        <h1>18 Reasons Why You're Special to Me ❤️</h1>
+        <h1>19 Reasons Why You're Special to Me ❤️</h1>
         <h2>Hey Komal!</h2>
-        <p>There are so many reasons to appreciate you. Here are 18 little reminders.</p>
+        <p>There are so many reasons to appreciate you. Here are 19 little reminders.</p>
       </header>
 
       <section className="progress-section">
@@ -139,7 +139,7 @@ function App() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
         >
-          <h2>You've opened all 18 letters! 💗</h2>
+          <h2>You've opened all 19 letters! 💗</h2>
           <p>And still, there are a million more reasons to appreciate you.</p>
         </motion.section>
       )}
